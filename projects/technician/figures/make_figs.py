@@ -427,7 +427,7 @@ def make_fig5_metrics_comparison():
     vals_t = [16.0, 0.5]  # 2–3 个工作日按 8h/d 取保守下限 16h；<30 分钟折合 0.5h
     bars1 = ax1.bar(
         labels_t, vals_t, width=0.5,
-        color=["#94A3B8", "#0F766E"], edgecolor="#334155", linewidth=1.0
+        color=["#94A3B8", "#94A3B8"], edgecolor="#334155", linewidth=1.0
     )
     ax1.set_title("月末核心报表核对耗时（小时）", fontsize=11, fontweight="bold", fontfamily=FONT_TITLE, pad=12)
     ax1.set_ylabel("小时", fontsize=10, fontfamily=FONT_BODY)
@@ -446,7 +446,7 @@ def make_fig5_metrics_comparison():
     done_s = [21.0, 21.0, 1.6]
     rem_s = [20.0, 25.0, 40.4]
 
-    colors_main = ["#1D4ED8", "#2563EB", "#0D9488"]
+    colors_main = ["#1D4ED8", "#1D4ED8", "#1E40AF"]
     colors_rem_bg = ["#DBEAFE", "#DBEAFE", "#EFF6FF"]
     colors_rem_edge = ["#1D4ED8", "#1D4ED8", "#1E40AF"]
 
